@@ -50,12 +50,29 @@ PROJECTS = [
     },
 ]
 
+STACK_GROUPS = [
+    ("LANGUAGES", ["python", "typescript", "go", "java", "c++", "bash", "javascript"]),
+    ("WEB & DATA", ["next.js", "react", "fastapi", "postgresql", "drizzle"]),
+    ("INFRA & TOOLS", ["docker", "linux", "git", "envoy", "anaconda"]),
+]
+
+# (status, topic, detail) — status is ACTIVE, NEXT or DONE
+EXPLORING = [
+    ("ACTIVE", "Google Apigee", "enterprise API management"),
+    ("ACTIVE", "Ping Identity", "IAM, SSO and federation"),
+    ("ACTIVE", "CyberArk", "privileged access management (PAM)"),
+    ("NEXT", "Gateway migrations", "legacy infra to modern API gateways"),
+]
+
+# (issuer, name, url)
 CERTS = [
     (
+        "Oracle",
         "Oracle Database 23ai SQL Associate",
         "https://catalog-education.oracle.com/pls/certview/sharebadge?id=742BD48671235356175C0E6DBE934D2368D25C0853BED7239CE57B9922B3E39F",
     ),
     (
+        "Python Institute",
         "PCEP – Certified Entry-Level Python Programmer",
         "https://www.credly.com/badges/8379acb9-1f63-4041-8d49-7b4e8f3c67fa/public_url",
     ),
@@ -87,8 +104,13 @@ def svg(width: int, height: int, label: str, body: str, style: str = "", font: s
 
 
 def write_all(assets: str, header: str, cards: dict[str, str], projects_heading: str,
-              activity_heading: str, extra: dict[str, str] | None = None) -> None:
-    """Write the SVGs to assets/<assets>/ and regenerate README.md."""
+              activity_heading: str, extra: dict[str, str] | None = None,
+              sections: list[tuple[str, str]] | None = None, certs_section: tuple[str, str] | None = None) -> None:
+    """Write the SVGs to assets/<assets>/ and regenerate README.md.
+
+    `sections` are (heading, markdown) blocks placed between the projects and the
+    activity graph. `certs_section` replaces the plain certificate line at the end.
+    """
     out = ROOT / "assets" / assets
     out.mkdir(parents=True, exist_ok=True)
     (out / "header.svg").write_text(header, encoding="utf-8")
@@ -100,14 +122,17 @@ def write_all(assets: str, header: str, cards: dict[str, str], projects_heading:
                 f'width="49%" alt="{e(p["repo"])}: {e(p["desc"])}"></a>')
 
     rows = [" ".join(card_link(p) for p in PROJECTS[i:i + 2]) for i in range(0, len(PROJECTS), 2)]
-    certs = " · ".join(f'<a href="{url}">{e(name)}</a>' for name, url in CERTS)
+    certs = " · ".join(f'<a href="{url}">{e(name)}</a>' for _, name, url in CERTS)
+    middle = "".join(f"### {h}\n\n{body}\n\n" for h, body in (sections or []))
+    ending = (f"### {certs_section[0]}\n\n{certs_section[1]}\n\n" if certs_section
+              else f"<sub>Certified · {certs}</sub><br>\n")
     readme = f"""<img src="./assets/{assets}/header.svg" width="100%" alt="{e(NAME)}, {e(ROLE)} in {e(CITY)}: {e(FOCUS)}.">
 
 ### {projects_heading}
 
 {chr(10).join(rows)}
 
-### {activity_heading}
+{middle}### {activity_heading}
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg?v=2">
@@ -115,8 +140,7 @@ def write_all(assets: str, header: str, cards: dict[str, str], projects_heading:
   <img src="./profile-3d-contrib/profile-green.svg?v=2" alt="My GitHub contribution calendar as a green 3D landscape, with language and activity breakdowns" width="100%">
 </picture>
 
-<sub>Certified · {certs}</sub><br>
-<sub>3D graph regenerated daily with <a href="https://github.com/yoshi389111/github-profile-3d-contrib">github-profile-3d-contrib</a>.</sub>
+{ending}<sub>3D graph regenerated daily with <a href="https://github.com/yoshi389111/github-profile-3d-contrib">github-profile-3d-contrib</a>.</sub>
 """
     (ROOT / "README.md").write_text(readme, encoding="utf-8")
     print(f"wrote README.md and {1 + len(cards) + len(extra or {})} SVGs to {out}")
