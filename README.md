@@ -1,16 +1,13 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/terminal/header-light.svg">
-  <img src="./assets/terminal/header-light.svg" width="100%" alt="Terminal: Carlos Andrés Huete, CS student and software developer in Madrid. Building API platforms, web apps and terminal tools; exploring Apigee, Ping Identity and CyberArk PAM. Stack: Python, TypeScript, Go, Java, C++, Bash, Next.js, React, FastAPI, PostgreSQL, Docker, Linux, Git, Envoy.">
-</picture>
+<img src="./assets/cozy/header.svg" width="100%" alt="Pixel-art cozy room on a snowy night: Carlos Andrés Huete, software developer from Madrid working on API platforms, IAM and terminal tools.">
 
-### ~/projects
+### ☕ Projects
 
-<a href="https://github.com/c4rl0s04/api-gateway-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal/api-gateway-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/api-gateway-light.svg"><img src="./assets/terminal/api-gateway-light.svg" width="49%" alt="api-gateway-platform: Apigee-inspired gateway with API key, OAuth, mTLS and rate-limit policies, plus an OIDC-protected control plane."></picture></a> <a href="https://github.com/c4rl0s04/biwenger-euroleague-stats"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal/biwenger-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/biwenger-light.svg"><img src="./assets/terminal/biwenger-light.svg" width="49%" alt="biwenger-euroleague-stats: fantasy basketball analytics with live scoring, market intelligence and squad-management tools."></picture></a>
+<a href="https://github.com/c4rl0s04/api-gateway-platform"><img src="./assets/cozy/api-gateway.svg" width="49%" alt="api-gateway-platform: Apigee-inspired gateway with API key, OAuth, mTLS and rate-limit policies, plus an OIDC-protected control plane."></a> <a href="https://github.com/c4rl0s04/biwenger-euroleague-stats"><img src="./assets/cozy/biwenger.svg" width="49%" alt="biwenger-euroleague-stats: fantasy basketball analytics with live scoring, market intelligence and squad-management tools."></a>
+<a href="https://github.com/c4rl0s04/ascii-motion"><img src="./assets/cozy/ascii-motion.svg" width="49%" alt="ascii-motion: real-time video playback as ASCII art in the terminal."></a> <a href="https://github.com/c4rl0s04/pomodoro-cli"><img src="./assets/cozy/pomodoro.svg" width="49%" alt="pomodoro-cli: terminal focus timer with a retro 3D clock and session stats."></a>
 
-<a href="https://github.com/c4rl0s04/ascii-motion"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal/ascii-motion-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/ascii-motion-light.svg"><img src="./assets/terminal/ascii-motion-light.svg" width="49%" alt="ascii-motion: real-time video playback as ASCII art in the terminal."></picture></a> <a href="https://github.com/c4rl0s04/pomodoro-cli"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal/pomodoro-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/pomodoro-light.svg"><img src="./assets/terminal/pomodoro-light.svg" width="49%" alt="pomodoro-cli: terminal focus timer with a retro 3D clock and session stats."></picture></a>
+<img src="./assets/cozy/divider.svg" width="100%" alt="">
 
-### ~/activity
+### 🌱 Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg?v=2">
