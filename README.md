@@ -1,13 +1,11 @@
-<img src="./assets/cozy/header.svg" width="100%" alt="Pixel-art cozy room on a snowy night: Carlos Andrés Huete, software developer from Madrid working on API platforms, IAM and terminal tools.">
+<img src="./assets/aurora/header.svg" width="100%" alt="Carlos Andrés Huete, software developer in Madrid: API platforms · IAM · terminal tools.">
 
-### ☕ Projects
+### Projects
 
-<a href="https://github.com/c4rl0s04/api-gateway-platform"><img src="./assets/cozy/api-gateway.svg" width="49%" alt="api-gateway-platform: Apigee-inspired gateway with API key, OAuth, mTLS and rate-limit policies, plus an OIDC-protected control plane."></a> <a href="https://github.com/c4rl0s04/biwenger-euroleague-stats"><img src="./assets/cozy/biwenger.svg" width="49%" alt="biwenger-euroleague-stats: fantasy basketball analytics with live scoring, market intelligence and squad-management tools."></a>
-<a href="https://github.com/c4rl0s04/ascii-motion"><img src="./assets/cozy/ascii-motion.svg" width="49%" alt="ascii-motion: real-time video playback as ASCII art in the terminal."></a> <a href="https://github.com/c4rl0s04/pomodoro-cli"><img src="./assets/cozy/pomodoro.svg" width="49%" alt="pomodoro-cli: terminal focus timer with a retro 3D clock and session stats."></a>
+<a href="https://github.com/c4rl0s04/api-gateway-platform"><img src="./assets/aurora/api-gateway.svg" width="49%" alt="api-gateway-platform: Apigee-style gateway: API keys, OAuth, mTLS, rate limits and an OIDC-protected control plane."></a> <a href="https://github.com/c4rl0s04/biwenger-euroleague-stats"><img src="./assets/aurora/biwenger.svg" width="49%" alt="biwenger-euroleague-stats: Fantasy basketball analytics with live scoring, market intelligence and squad-management tools."></a>
+<a href="https://github.com/c4rl0s04/ascii-motion"><img src="./assets/aurora/ascii-motion.svg" width="49%" alt="ascii-motion: Play any video as real-time ASCII art in your terminal, with seeking and dithering."></a> <a href="https://github.com/c4rl0s04/pomodoro-cli"><img src="./assets/aurora/pomodoro.svg" width="49%" alt="pomodoro-cli: Terminal focus timer with a retro 3D clock, work/break cycles, notifications and session stats."></a>
 
-<img src="./assets/cozy/divider.svg" width="100%" alt="">
-
-### 🌱 Activity
+### Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg?v=2">
