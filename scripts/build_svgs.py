@@ -44,7 +44,8 @@ def rack(x: int, y: int, units: int, rnd: random.Random) -> str:
 def header() -> str:
     rnd = random.Random(8)
     W, H = 840, 280
-    b = [f'<rect width="{W}" height="{H}" fill="{BG}"/>', rack(28, 28, 11, rnd), rack(158, 28, 11, rnd)]
+    b = [f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="10" fill="{BG}" stroke="{LINE}" stroke-width="2"/>',
+         rack(28, 28, 11, rnd), rack(158, 28, 11, rnd)]
     b.append(f'<rect x="300" y="28" width="512" height="224" rx="10" fill="{PANEL}" stroke="{LINE}"/>')
     b.append(f'<text x="324" y="60" font-family="{MONO}" font-size="11" fill="{AMBER}" letter-spacing="2">MISSION CONTROL · MAD-01</text>')
     b.append(f'<text x="324" y="100" font-size="32" font-weight="700" fill="{TEXT}">{e(NAME)}</text>')
