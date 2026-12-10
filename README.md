@@ -25,4 +25,4 @@
 
 <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=742BD48671235356175C0E6DBE934D2368D25C0853BED7239CE57B9922B3E39F"><img src="./assets/mission-control/cert-1.svg" width="49%" alt="Oracle: Oracle Database 23ai SQL Associate"></a> <a href="https://www.credly.com/badges/8379acb9-1f63-4041-8d49-7b4e8f3c67fa/public_url"><img src="./assets/mission-control/cert-2.svg" width="49%" alt="Python Institute: PCEP – Certified Entry-Level Python Programmer"></a>
 
-<sub>3D graph regenerated daily with <a href="https://github.com/yoshi389111/github-profile-3d-contrib">github-profile-3d-contrib</a>.</sub>
+

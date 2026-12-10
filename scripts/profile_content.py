@@ -140,7 +140,7 @@ def write_all(assets: str, header: str, cards: dict[str, str], projects_heading:
   <img src="./profile-3d-contrib/profile-green.svg?v=2" alt="My GitHub contribution calendar as a green 3D landscape, with language and activity breakdowns" width="100%">
 </picture>
 
-{ending}<sub>3D graph regenerated daily with <a href="https://github.com/yoshi389111/github-profile-3d-contrib">github-profile-3d-contrib</a>.</sub>
+{ending}
 """
     (ROOT / "README.md").write_text(readme, encoding="utf-8")
     print(f"wrote README.md and {1 + len(cards) + len(extra or {})} SVGs to {out}")
